@@ -126,4 +126,6 @@ Reporta vulnerabilidades de forma privada según [SECURITY.md](SECURITY.md).
 
 ## Licencia
 
-Código y marca con todos los derechos reservados. Ver [LICENSE](LICENSE).
+El código se publica bajo la licencia [MIT](LICENSE). La marca Chusquisimas
+(nombre, logotipo, `public/brand/`, textos y datos de productos y fotografías)
+conserva todos los derechos reservados: ver [TRADEMARK.md](TRADEMARK.md).

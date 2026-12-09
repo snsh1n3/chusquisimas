@@ -1,21 +1,21 @@
-Copyright (c) 2026 Chusquisimas. Todos los derechos reservados.
+MIT License
 
-Este repositorio es público solo para consulta. El código fuente, el diseño,
-los textos, las fotografías, el logotipo y demás elementos de la marca
-Chusquisimas son propiedad de sus titulares.
+Copyright (c) 2026 Juan Felipe Castillo Collazos
 
-No se concede ninguna licencia de uso, copia, modificación, distribución ni
-explotación comercial, total o parcial, sin autorización previa y por escrito
-de los titulares. Las condiciones de servicio de GitHub permiten ver y bifurcar
-(fork) el repositorio dentro de GitHub; eso no otorga ningún otro derecho.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Las dependencias de terceros (Next.js, React, OpenNext y demás paquetes
-listados en package.json) conservan sus propias licencias.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
----
-
-Copyright (c) 2026 Chusquisimas. All rights reserved.
-
-This repository is public for reference only. No license is granted to use,
-copy, modify, distribute or exploit any part of it without prior written
-permission. Third-party dependencies keep their own licenses.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
